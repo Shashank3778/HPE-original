@@ -48,9 +48,9 @@ const StartOrResumeCourseCard = () => {
         .then(data => {
           if (data?.completion_summary?.incomplete_count === 0) {
             setIsComplete(true);
-            setApiCalled(true)
           }
         })
+      setApiCalled(true)
     }
   }, [courseId]);
 
