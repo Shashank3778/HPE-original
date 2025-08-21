@@ -130,10 +130,20 @@ const messages = defineMessages({
     defaultMessage: 'Pick up where you left off',
     description: 'Text describing to the learner that they can return to the last section they visited within the course.',
   },
+  completeBlurb: {
+    id: 'learning.outline.completeBlurb',
+    defaultMessage: 'Congratulations! You have completed this course.',
+    description: 'Text describing to the learner that they can return to the last section they visited within the course.',
+  },
   resume: {
     id: 'learning.outline.resume',
     defaultMessage: 'Resume course',
     description: 'Anchor text for button that would resume course',
+  },
+  complete:{
+    id: 'learning.outline.complete',
+    defaultMessage: 'View Progress',
+    description: 'Anchor text for button that would complete course',
   },
   setGoal: {
     id: 'learning.outline.setGoal',
